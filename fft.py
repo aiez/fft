@@ -90,7 +90,7 @@ def adds(src, it=None):
   for x in src: it = add(it, x)
   return it
 
-##-- 3. Discetization --------------------------------------------
+#-- 3. Discretization -------------------------------------------
 def cuts(data, rows, y):
   ys = [y(r) for r in rows]
   for at in data.x:
@@ -230,7 +230,7 @@ def qty(v):
     return int(v) if int(v)==v else round(v, the.Round)
   return v
 
-#-- 7. Dests/ demos --------------------------------------------
+#-- 7. Tests/ demos --------------------------------------------
 def test_main():
   data  = Data(csv(the.file))
   y     = memo(lambda r: disty(data, r))
